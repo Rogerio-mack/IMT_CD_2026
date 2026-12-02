@@ -155,3 +155,9 @@ Parte escrita, questões envolvendo:
 Parte prática (Lab):
 1. Parte I: Previsão de Série temporal, com comparativo de modelos estatísticos e de aprendizado de máquina
 2. Parte II: Classificação e Clusterização, envolvendo LLM embedding, GridSearch CV e acuracidade de clusterização
+
+#### Gabaritos e notas finais
+
+- [Gabarito Lab](https://colab.research.google.com/github/Rogerio-mack/IMT_CD_2026/blob/main/IMT_CD_P4_2026_solucao.ipynb)
+- [Gabarito Teoria](https://github.com/Rogerio-mack/IMT_CD_2026/blob/main/P4_gabarito.pdf)
+- Notas Finais no sistema
